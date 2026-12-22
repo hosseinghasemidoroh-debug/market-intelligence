@@ -1,0 +1,4 @@
+<div class="mb-3"><label class="form-label">نام بازار</label><input name="name" class="form-control" value="{{ old('name', $market->name) }}" required maxlength="150"></div>
+<div class="mb-3"><label class="form-label">کد یکتا (انگلیسی)</label><input name="code" class="form-control" value="{{ old('code', $market->code) }}" required maxlength="60" dir="ltr"><div class="form-text">مثال: forex، gold، oil، crypto</div></div>
+<div class="mb-3"><label class="form-label">توضیحات</label><textarea name="description" class="form-control" rows="3">{{ old('description', $market->description) }}</textarea></div>
+<div class="mb-3"><label class="form-label">وضعیت</label><select name="status" class="form-select"><option value="active" @selected(old('status', $market->status ?: 'active') === 'active')>فعال</option><option value="inactive" @selected(old('status', $market->status) === 'inactive')>غیرفعال</option></select></div>
